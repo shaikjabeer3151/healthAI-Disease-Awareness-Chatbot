@@ -1,0 +1,5 @@
+{
+  "name": "HealthAI - Disease Awareness Chatbot",
+  "description": "An AI-driven public health chatbot for disease awareness and preventive guidance, powered by Gemini.",
+  "requestFramePermissions": []
+}
